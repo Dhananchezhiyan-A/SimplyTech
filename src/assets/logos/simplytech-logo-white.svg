@@ -7,5 +7,5 @@
   <circle cx="30" cy="44" r="3" fill="#A5B4FC"/>
   <circle cx="46" cy="20" r="3" fill="#A5B4FC"/>
   <text x="72" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF">Simply</text>
-  <text x="188" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#36B7A4">Tech</text>
+  <text x="170" y="40" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" fill="#36B7A4">Tech</text>
 </svg>
